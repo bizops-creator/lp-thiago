@@ -14,4 +14,602 @@
 
 @font-face {
   font-family: 'Publica Play';
-  src: url('data:font/woff2;base64,d09GMgABAAAAAAw4AA4AAAAAFggAAAvhAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAADGAAfAogXByBFgZgAIFQCDoREArFGIUOCwYIKwE2AiQDCAsGBAQgBSAMhR0bUxsVk4VsYwccEn8ccG78YW7wYMcwF3isw/9/Z9z7N7bIbeY6iY6IiiwSreYgURwRreIgUSwSreYgq6pIlEZEpTIiUiUistK6Iit5V90beZfdre4fRETEw3REvExEPMxDPMzD8DAdEQt9v8p979D3/w6bWf0/WETf/ztsyv4fLJYy/0U8w6Y8fN6H3fcOfR9ExEM8TEfEQ99v7Xufvj8iIuJhOiIeskiURmREpEZEZKV1RVbyrro38i67W90/iIiIh+mIeJiHeJiH4WE6Ihb6fqX73qHvv0TEw3REvO/hZ//vC9v/wXv7/vD/Gft+jX0REfEwHREP8xAP8zD0fRAREfEwHREP0xHxMA/xMA/Dw/R9EBHLf6HvV7rvHfr+iIiH6Yh46Putfe/T90dERDxMR8RDFonSiIyI1IiIrLSuyEreVfdG3mV3q/sHERHxMB0RD/MQD/MwPExHxELfr3TfO/T9l4h4mI6I9/P/D5b9v/fevt9nPzL2fXp/IuJhOiIe5iEe5mHodxAREQ/TEfEwHREP0xHxMA/xMA/D90FEnp/+Nf6Bvj9k+S/iGXl/+r7f6X/Evh+ySJRmS/vI98fIitK696UofX8pSl+U1r0rffmR74+R95eR/6f/90XpX8QzYvkv70//9zvdX8Qz8v4k/0/vT0T+n4hn2PKRfIcsInmGLB8pInmGLCJ5hv8fPofvDzkOfD9EnuPA80Mckec48BwHnh8iy38Rz8jzUzwjz0/xTMRX5KfyTMRX5Kdi9ZFrFfmpWIs4E9FExJlYbeRMRIYsnIhMRL6bIhPxbv7Zf7b3g3ezvR/C23v7Prw9tL2z7b+3X8Tee9vbe3vef4p9v8beX8Tee9tbe95be95bi8iY/b/v5/8fPofvDzkOfD9Enh9X+V+K/9b7p74X9Yg8P96R74/r6fscV9nHfeT78f70/YfT/UNpXfmR75X+9P9gXelP//eLpXSv9Ivs4z6yfKTI8+PdS8Q78v14R/5/iGfI8v9EPEOWjxR5hixFnh/i/8Xn8P0hx4Hvh8hzHHh+iCPyHAee48DzQ2T5L+IZeX6KZ+T5KZ6J+Ir8VJ6J+Ir8VKw+cq0iPxVrEWcimog4E6uNnInIkIUTkYnId1NkIt7NP/vP9n7wbra9v+f9Z2zeZ/vP7Pe/7P1n9vuZPfubPZvZ3w9mzz6zZ/+f9/Yze/b/eTP7mff/eTPbe2fveWfPPjPbe2vvnb3nnS0SrfT9X98fIyuiNDL2fSlK696XovT9pSh9UVr3rvTlR74/Rt5fRt5fRt5fI/XlP6L0Rf9fivpHvj/GP7LSR6pE6SPfE/mJ/FTkJ/InIvMT+RP5v0XkJ/InIiulK7KllPa9tO/9pSh9/9f7/1L6onXvv7R9UdqXvvS9tO+lvp9KX5TSf72L/F+iv0bpX/p+pftf+n6VrvSRvsh/vXulb99K6RvpWumL0r9U+pW+fSnvV7pS2reU9ktpK6Vvper+UtrW8n+97//1/V/a/9P3K933DpvW8v+A/T/p/v+YvT9fN637n+77X7rvv9b9/+E9vLfX+V/P15W+/0ffN62f1/k/z9eVrv+h+6b7/uHeN9zXvT9793N/9O69f9W7r9tXfX/F++O9a+/7D/O+Wff+UfT+Ufd/Mft/Mvv+mN0/m96+Z/b/7X3/+O+e++6ffV/MfN/EPl9jH62xj/vY++vY9+n9vUWeH2N/Ecs78hyHnh9ieUf8v/A5fH/IceD7IfIch54fxBF5jgPPceD5IbL8F/GMPD/FM/L8FM9EfEV+Ks9EfEV+KlYfuVaRn4q1iDMRE9FExJlYbeRMRIYsnIhMRL6bIhPxbv7Zf7b3g3ez7X0We2fM9p6Nff/Zto/s98bW/rN79uxtZmP29v7etvbMxt7be9ve/z9mzzz7f/aeefY2M3uPveeePfN9z947z37m/b/v5/8fPofvDzkOfD9Enh9X+V+K/9b7p74X9Yg8P96R74/r6fscV9nHfeT78f70/YfT/UNpXfmR75X+9P9gXelP//eLpXSv9Ivs4z6yfKTI8+PdS8Q78v14R/5/iGfI8v9EPEOWjxR5hixFnh/i/8Xn8P0hx4Hvh8hzHHh+iCPyHAee48DzQ2T5L+IZeX6KZ+T5KZ6J+Ir8VJ6J+Ir8VKw+cq0iPxVrEWcimog4E6uNnInIkIUTkYnId1NkIt7NP/vP9n7wbra9f/aeP9vbe9s7Y7b3997e3xt79mzvs7F79pxt9rztfbZ3NmffN/b+M/fPM9/MzN7eY++x99mz9/8PM/fPM9/M9p7Z296ZZz+zzzz7z/bOM9v7bNsX2fd9Z+zbF9n3i+wjRfwi+8gy/v+Yv/8X84/kffj+EP/I90MeKco78v2Rorwj+f8i8v8Rz5D8NfI1shR5fsiR5NfI98v4f8bH8PEhx+HjY/g4HHkOHB/DwcOR58CRD3Hk+SEcfhzY/oWw/R/C8n+E5Z8Zyx8yZPmHYfldhpb9XpX9fyt9UVqfV6XPPpXWZ/X+X2l9XpV99ml9XpWur8q++bSufVrXvyPff0S++0b++0a+/0b+X0b+P+L/Wv6XorwveX6I/0v5X+L/Ev6XpbyveX6I/0v4X8LyjsD7InmOzPMidkRsR/7byL6v5L/eI/FvkfmJ+F9EfiK+Iv9VpL5ErEWcidWI/VTMRETEatS+RGREasR+KvZV7H9p+X8RzyCejZCJvBuRiXiGeDbCbCLbZ6G9H2bb+zXbf2bb+3Pbf2Zvv5i9f2z7N7Hvt9jHMzbvW9v3zNhntvep9XvCpnWtrwmbVur8R9v7v977v7S/v8/fE++P7+/7w++NfWv9L+GfWv8XbH+b7d8I20fsf7Tf3/u7Uer3l7RfsXwreX+x/Epsv5v9v4b397zfjb1/3ttH9vbe3veH/98WkWff9/P/D5/D94ccB74fIs9x4PkhjshzHHiOA88PkeW/iGfk+Sme99+Y7NnbzGzP3ntnzzxbRN77bMz+/7uY/X/3Ervv7V3C3jvvXeb7Z0zet33/sO/f5++9f9W7m/8/vU+X9r3Sl9b+/pbeffrfX9K7pXTvSl9K6Uvpu2g/wreRvot9EfqXrn0pSvtX/v+b7v9f/H9bRH6b/9+p///m//fGfI8P9D7C8l/CM0R+jbyP8Ncc+XUOfI0D78j3RxyRvyYOfI0DxzNkf418Z6T4NfKfkeK/8I9U7EfcPzI8Rj7Ekccj7B8ZfhyODwffx3DkI8P3MRz/yNj+kWG+I/PrHPl1DshzYPmHse8fGfYfGXv7Y/wjg70fsHwEew7Dco59HMMex/4hluXw+Nix/AnLcizvGPs+xnzfTf6beEYfHxlRHzIOfVwYvN/3n2LfZ+z7f4/M7NnfzN77T/v+b77vYv+/9/Gfef/v+/n/B8/h+0OOA98PkeccwTjEjshzHHiOA88PkeW/iGfk+Sme9z7vGft+jX2Zg3eOfT9k9u7Ze5+Nff/uM9vev/eZvf/7vK+XpG/vXfV+9f8fI+8fIz9S9Nco/Utp/432v/T/X2nff5mU1v+N0r+M66p0pXXf3pWif+lP/3eV0v6lf/fN/+vMOf8/mP/fGe8f8e/I+8f9/Y/+pXSv9K7Sl670/eP/t6V0H3nv/29K//XfI89fSvtS2n9p25fsfynvj9K/lPclpS+lfynf9z6+tfeNtfetff/wX9bZpW1bSlsrfVuKfv+u9G0pbduKfv99mX/+f87bH9n3i2wX57vS57tSvjtl+ZfK96b0+6X0+6Uo/8+W//w++S/v772ZPfvvvM/e9p9mznzvzOx7e+Y7z95mzvZ+6PuW7X36/pbebeX9LdlXynvvyt7/M+f/D/P/FfOP5H24vR9ieXffB2/PZ7E329u7vHce3uXZvbeH9v/fxfZ/6L1vTf99mH/+X8D9wT6f0N4X+XwR+yvCHxF9X/L6EvGfEfFXZPyHff8V/v9h/t/8f8v9H+rzvP/K+O/E9D9Y9b/p+m7iXyO/xOq70UvEl1h9N9pE/m9R/FssvyKrG2X8LpZ9jfl/I/uL7P+Zff8vdf7TfM7ff43wP8E6/6H9n83vH2P7VfajM/uR6fuh+b7wR/T3m8LfxvS37NfIcl8vshzWfL9kfMhyvsh6v7B9P4S399m9ffh7v83e3v6Zvf98/u+Wve8j++w///9j6N/v++Pzffxnzv/X6PsaXN+Nvt+NfevGvuzHPn8S+/8R+xWxvCP2K9b9ivNvsfyKWPZVeF+s+xXpXyP2U7GvYu99596v2Pcv977vvX/p+6P73vv+6H3ff/wP6+zSfs9Y9nvfvv+490tZpX3fuvX/0vvv99Z/5f8Xn8P3X96u7x8Z9r8g878I/pGxdW9vO/vXjL33zOxZs+/teXfPzPceXN/m/VtmzzzvMvv/r83/03vemdmzt5ntfWrvrdfz7u7eZtZp3Z59/3DvzOxtZnfPM/v9wby9zZzNvrW9Lz9ZpX9fytYpbbeU9Uv+b8R/b0z/I6L8V9W/qvepT4D/2mC1fE7YfDfr+w/f//P9f8L3C+4v2ffFvl9kuxXh7yrwU6wXsc4Uv1Xst8D8Pxf2P4rO/x/u/xW9f0T/P1hHivO7U73fjb7fjb7fjW9PZ7G398Hbm7H/z377yLP/Z7/+zM7/v7Xvv4V9f8j7wT4vIvscYvkOshyzfAdY3pHfT6v/u6/v0vct93vff37f/zv7/VfWf+m7m7zfx7G3fV4v8/4w7vMvP9Tz39T7fXm/+37fWf8/vF9wn8/fF++PfD9E9vme6v9eOvfP/D/S/z88m7/3GfN7v977v8m/p2Pfkf+e6P2exPa7WPZVeF+g/S6w/FvsV8TyjrD/Fcs7Yr8innfk+UvE8o7EfsX8v+W/xfIrsfyKbL9K8asbVfwa8f8t+H+X/XfF/L+VvXfOvhvm+zbvY/8fvv+zT/97zN6f77+L/f/37W9P9f0bU3P/D7BfEfsVsV9V3q8I/ypC/6OofzG+PZ0p9v/Zb0+s+296f8zef2bvH+m/u/v9Z7b/v/97v38Y7X1G/j+8P3Bfsv7/t7X8b7HvP97bc/gM78/6O/L7EfEPiPeXUvv9Z6X7Uub3Fz8jVvfH9IxsNfI1YvXfWP2PiP9H3j9Glp/m+78U+bXyv0T9N/I9Mv6fWP8v/b8w+v9n9j8S8w//H27/p/+d+/4re39w/Z6b/Afp67vW+8Z+Ddf6/mXfr/L/Gf/f3feP/Dvy/RH/j6m7f+b7Uf8/vF/wffH+6NoX9f+YmvdH//vK/y9SbyL9S9p7Z0qf/38pU//v9u9V8T6WfZ/I/y72v8T8N8JvEfn+P/t9Ovt+Nf2eZffP7P9sff/I/h7W++Pef2Xff8S+j+wfOfrY0ZepOcbG/v7Z++P1fTf6fpXvX+X7V/n+bfeO/u8b+b9EfYnkPyL6Uvr+Udf9j4X/pZfX+D69p6+Zvb++p69p++L90feXUnvviOiv6VrpWunNlrZZ7UvpXulbUfaPuv6lrI+UvnSp/6X06SOnL6X9o66VvlvK9shq70vpG9W1X2R7ZPl/ofunv7+UtnvWfG9I0+/eY27bW9pba3uPZ2v6n967Z/b/7H1vTf99mH/+X8C+EfsVsV8R+/8R/f9v27+FfX/I+8G+P0Y/MubfO2P++Z6Ybe+v+b7N+yPffwzP/v/F9yvvN733vSPl+5v3X0XbT+b/2by9fep7vdfbfO/3+6N7f/V9b+r7v96/NfXf0+d/rfdH/jvS/y+d/0f8e9r9U6K3p++vDffP/H/bO9m+W2W/fUf8N/XfS9S/qvdvE9fP6vte3N7vE7e/8pX+60pU+q+0v1K9e6W9fclb0f79lX+lfSl9X2lfylvRtv8Z2R/j3+D7GfHfGP6p2K9Y9pXoexTd3h/p3pX9N+o++rXv3zL+fzv/L/H/Gf+P6P83+/w878vHfv8+vH8f74+P+Zqf+vX++Jj8vU9Y6+rX+Tf6d/v7O74X6v3r77gX6b/r7K78X6b8b7P+P/z4R+/O9v/+w//n07+/0v7+/s7/xe7t/t3+/u7+ze79/v7u/s/+fv7+zu/E7u/8Tu//49b+zv/E6v/87q/+rv7+zv/P7v/G7v7+/+Xv/f5uXN78vfv/O6s3f79bv/P7u/f7v9f9uvl5U/v3v/P/u9Nvv/P/uXur9H/6Z9uVNfX++X/C7f+b+YfxX2P4p/I/ZfEf+p7S9p7bV4Z/C+9K+/uXtzX8H/w6v/Uv5X6F8V9uVN7Wv93+b9Xf7d2LvtX/w/v7v/b2p7vX+XvSvtW+lf6VvrvSvtG8pf6UubW99O++77+/v8/e9p7zPvGvG6n3G9m3G3vve6P3reZte959m1rXvN/reP9u3P3vbe7/O6n/f6Hnv/f5uVtZp9r7bW/P/v+O3vff8Wf2Z7b8WfV/mZbe/WfV/v9K/qexTfvzM1eX+M/M9Y6b/Y9f8Z7/3V9qf9X+X7Uv6n9X3reXfGvv9u/reMdfre7v83e3v6XvrvaN9bXftWulb6rvSvtG8pf770fWv9FevfSvdX9uVPvvef9uVN+vaN/u9N9ffG/nvS96b+Xsr9v/O9X++vDO9V++/uXurbF73f+XunbV/9f8pUvbe3F+++0vG5eX3WfWv9Fevf6fG5X3Gfm7XvGfE7r9u3PrXve7UvqvtL2SnnvlH/f9t/8b9T8f8m9a76d/b7d/V3Yu+vG/nvsX+fWfeP++Y/O6fveWfWp7bX6vS+E7y9p/X+P3uX5/deH/r/b+n5Tve/t3V/aVvf9X/9/Y++fGv6XveudG9P/N/I3u70bXes/N6vtf/n+VvTfe/p1TvdX+nvT96X8u9P2bXXt9eX3WeX9X/fndN/I/F++Pte/b+H5pW2fNdfGvv9tX/XveZ+Vve7UvqW0df770vfv7eW9ufO7Wv6XvfeXurc7va3pX9f2vS+Vf0/N+pWyfTfd2vve9P2X/ndKveW9N/fevvefGveUfF+X3WdV9E/Kfv+Wdm/KfnfKvmeU/K9K/p/X9G9X/nfm71bUfM6fvmTfe9P/b/b3VvW6v3pW+K3PvpWxS93unfV/p70vem/uXf3bUfF3b9eeXfe+XfdfI/FvWfWffL/JvUffP++bXe9b1be/7vfeXdf9uU/Z+u7/NfcveX+v++X/T+07Xvbe69N6u++X8W8fe9/p8bndfN/p1f/p
+  src: url('data:font/woff2;base64,d09GMgABAAAAAAw4AA4AAAAAFggAAAvhAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAADGAAfAogXByBFgZgAIFQCDoREArFGIUOCwYIKwE2AiQDCAsGBAQgBSAMhR0bUxsVk4VsYwccEn8ccG78YW7wYMcwF3isw/9/Z9z7N7bIbeY6iY6IiiwSreYgURwRreIgUSwSreYgq6pIlEZEpTIiUiUistK6Iit5V90beZfdre4fRETEw3REvExEPMxDPMzD8DAdEQt9v8p979D3/w6bWf0/WETf/ztsyv4fLJYy/0U8w6Y8fN6H3fcOfR9ExEM8TEfEQ99v7Xufvj8iIuJhOiIeskiURmREpEZEZKV1RVbyrro38i67W90/iIiIh+mIeJiHeJiH4WE6Ihb6fqX73qHvv0TEw3REvO/hZ//vC9v/wXv7/vD/Gft+jX0REfEwHREP8xAP8zD0fRAREfEwHREP0xHxMA/xMA/Dw/R9EBHLf6HvV7rvHfr+iIiH6Yh46Putfe/T90dERDxMR8RDFonSiIyI1IiIrLSuyEreVfdG3mV3q/sHERHxMB0RD/MQD/MwPExHxELfr3TfO/T9l4h4mI6I9/P/D5b9v/fevt9nPzL2fXp/IuJhOiIe5iEe5mHodxAREQ/TEfEwHREP0xHxMA/xMA/D90FEnp/+Nf6Bvj9k+S/iGXl/+r7f6X/Evh+ySJRmS/vI98fIitK696UofX8pSl+U1r0rffmR74+R95eR/6f/90XpX8QzYvkv70//9zvdX8Qz8v4k/0/vT0T+n4hn2PKRfIcsInmGLB8pInmGLCJ5hv8fPofvDzkOfD9EnuPA80Mckec48BwHnh8iy38Rz8jzUzwjz0/xTMRX5KfyTMRX5Kdi9ZFrFfmpWIs4E9FExJlYbeRMRIYsnIhMRL6bIhPxbv7Zf7b3g3ezvR/C23v7Prw9tL2z7b+3X8Tee9vbe3vef4p9v8beX8Tee9tbe95be95bi8iY/b/v5/8fPofvDzkOfD9Enh9X+V+K/9b7p74X9Yg8P96R74/r6fscV9nHfeT78f70/YfT/UNpXfmR75X+9P9gXelP//eLpXSv9Ivs4z6yfKTI8+PdS8Q78v14R/5/iGfI8v9EPEOWjxR5hixFnh/i/8Xn8P0hx4Hvh8hzHHh+iCPyHAee48DzQ2T5L+IZeX6KZ+T5KZ6J+Ir8VJ6J+Ir8VKw+cq0iPxVrEWcimog4E6uNnInIkIUTkYnId1NkIt7NP/vP9n7wbra9v+f9Z2zeZ/vP7Pe/7P1n9vuZPfubPZvZ3w9mzz6zZ/+f9/Yze/b/eTP7mff/eTPbe2fveWfPPjPbe2vvnb3nnS0SrfT9X98fIyuiNDL2fSlK696XovT9pSh9UVr3rvTlR74/Rt5fRt5fRt5fI/XlP6L0Rf9fivpHvj/GP7LSR6pE6SPfE/mJ/FTkJ/InIvMT+RP5v0XkJ/InIiulK7KllPa9tO/9pSh9/9f7/1L6onXvv7R9UdqXvvS9tO+lvp9KX5TSf72L/F+iv0bpX/p+pftf+n6VrvSRvsh/vXulb99K6RvpWumL0r9U+pW+fSnvV7pS2reU9ktpK6Vvper+UtrW8n+97//1/V/a/9P3K933DpvW8v+A/T/p/v+YvT9fN637n+77X7rvv9b9/+E9vLfX+V/P15W+/0ffN62f1/k/z9eVrv+h+6b7/uHeN9zXvT9793N/9O69f9W7r9tXfX/F++O9a+/7D/O+Wff+UfT+Ufd/Mft/Mvv+mN0/m96+Z/b/7X3/+O+e++6ffV/MfN/EPl9jH62xj/vY++vY9+n9vUWeH2N/Ecs78hyHnh9ieUf8v/A5fH/IceD7IfIch54fxBF5jgPPceD5IbL8F/GMPD/FM/L8FM9EfEV+Ks9EfEV+KlYfuVaRn4q1iDMRE9FExJlYbeRMRIYsnIhMRL6bIhPxbv7Zf7b3g3ez7X0We2fM9p6Nff/Zto/s98bW/rN79uxtZmP29v7etvbMxt7be9ve/z9mzzz7f/aeefY2M3uPveeePfN9z947z37m/b/v5/8fPofvDzkOfD9Enh9X+V+K/9b7p74X9Yg8P96R74/r6fscV9nHfeT78f70/YfT/UNpXfmR75X+9P9gXelP//eLpXSv9Ivs4z6yfKTI8+PdS8Q78v14R/5/iGfI8v9EPEOWjxR5hixFnh/i/8Xn8P0hx4Hvh8hzHHh+iCPyHAee48DzQ2T5L+IZeX6KZ+T5KZ6J+Ir8VJ6J+Ir8VKw+cq0iPxVrEWcimog4E6uNnInIkIUTkYnId1NkIt7NP/vP9n7wbra9f/aeP9vbe9s7Y7b3997e3xt79mzvs7F79pxt9rztfbZ3NmffN/b+M/fPM9/MzN7eY++x99mz9/8PM/fPM9/M9p7Z296ZZz+zzzz7z/bOM9v7bNsX2fd9Z+zbF9n3i+wjRfwi+8gy/v+Yv/8X84/kffj+EP/I90MeKco78v2Rorwj+f8i8v8Rz5D8NfI1shR5fsiR5NfI98v4f8bH8PEhx+HjY/g4HHkOHB/DwcOR58CRD3Hk+SEcfhzY/oWw/R/C8n+E5Z8Zyx8yZPmHYfldhpb9XpX9fyt9UVqfV6XPPpXWZ/X+X2l9XpV99ml9XpWur8q++bSufVrXvyPff0S++0b++0a+/0b+X0b+P+L/Wv6XorwveX6I/0v5X+L/Ev6XpbyveX6I/0v4X8LyjsD7InmOzPMidkRsR/7byL6v5L/eI/FvkfmJ+F9EfiK+Iv9VpL5ErEWcidWI/VTMRETEatS+RGREasR+KvZV7H9p+X8RzyCejZCJvBuRiXiGeDbCbCLbZ6G9H2bb+zXbf2bb+3Pbf2Zvv5i9f2z7N7Hvt9jHMzbvW9v3zNhntvep9XvCpnWtrwmbVur8R9v7v977v7S/v8/fE++P7+/7w++NfWv9L+GfWv8XbH+b7d8I20fsf7Tf3/u7Uer3l7RfsXwreX+x/Epsv5v9v4b397zfjb1/3ttH9vbe3veH/98WkWff9/P/D5/D94ccB74fIs9x4PkhjshzHHiOA88PkeW/iGfk+Sme99+Y7NnbzGzP3ntnzzxbRN77bMz+/7uY/X/3Ervv7V3C3jvvXeb7Z0zet33/sO/f5++9f9W7m/8/vU+X9r3Sl9b+/pbeffrfX9K7pXTvSl9K6Uvpu2g/wreRvot9EfqXrn0pSvtX/v+b7v9f/H9bRH6b/9+p///m//fGfI8P9D7C8l/CM0R+jbyP8Ncc+XUOfI0D78j3RxyRvyYOfI0DxzNkf418Z6T4NfKfkeK/8I9U7EfcPzI8Rj7Ekccj7B8ZfhyODwffx3DkI8P3MRz/yNj+kWG+I/PrHPl1DshzYPmHse8fGfYfGXv7Y/wjg70fsHwEew7Dco59HMMex/4hluXw+Nix/AnLcizvGPs+xnzfTf6beEYfHxlRHzIOfVwYvN/3n2LfZ+z7f4/M7NnfzN77T/v+b77vYv+/9/Gfef/v+/n/B8/h+0OOA98PkeccwTjEjshzHHiOA88PkeW/iGfk+Sme9z7vGft+jX2Zg3eOfT9k9u7Ze5+Nff/uM9vev/eZvf/7vK+XpG/vXfV+9f8fI+8fIz9S9Nco/Utp/432v/T/X2nff5mU1v+N0r+M66p0pXXf3pWif+lP/3eV0v6lf/fN/+vMOf8/mP/fGe8f8e/I+8f9/Y/+pXSv9K7Sl670/eP/t6V0H3nv/29K//XfI89fSvtS2n9p25fsfynvj9K/lPclpS+lfynf9z6+tfeNtfetff/wX9bZpW1bSlsrfVuKfv+u9G0pbduKfv99mX/+f87bH9n3i2wX57vS57tSvjtl+ZfK96b0+6X0+6Uo/8+W//w++S/v772ZPfvvvM/e9p9mznzvzOx7e+Y7z95mzvZ+6PuW7X36/pbebeX9LdlXynvvyt7/M+f/D/P/FfOP5H24vR9ieXffB2/PZ7E329u7vHce3uXZvbeH9v/fxfZ/6L1vTf99mH/+X8D9wT6f0N4X+XwR+yvCHxF9X/L6EvGfEfFXZPyHff8V/v9h/t/8f8v9H+rzvP/K+O/E9D9Y9b/p+m7iXyO/xOq70UvEl1h9N9pE/m9R/FssvyKrG2X8LpZ9jfl/I/uL7P+Zff8vdf7TfM7ff43wP8E6/6H9n83vH2P7VfajM/uR6fuh+b7wR/T3m8LfxvS37NfIcl8vshzWfL9kfMhyvsh6v7B9P4S399m9ffh7v83e3v6Zvf98/u+Wve8j++w///9j6N/v++Pzffxnzv/X6PsaXN+Nvt+NfevGvuzHPn8S+/8R+xWxvCP2K9b9ivNvsfyKWPZVeF+s+xXpXyP2U7GvYu99596v2Pcv977vvX/p+6P73vv+6H3ff/wP6+zSfs9Y9nvfvv+490tZpX3fuvX/0vvv99Z/5f8Xn8P3X96u7x8Z9r8g878I/pGxdW9vO/vXjL33zOxZs+/teXfPzPceXN/m/VtmzzzvMvv/r83/03vemdmzt5ntfWrvrdfz7u7eZtZp3Z59/3DvzOxtZnfPM/v9wby9zZzNvrW9Lz9ZpX9fytYpbbeU9Uv+b8R/b0z/I6L8V9W/qvepT4D/2mC1fE7YfDfr+w/f//P9f8L3C+4v2ffFvl9kuxXh7yrwU6wXsc4Uv1Xst8D8Pxf2P4rO/x/u/xW9f0T/P1hHivO7U73fjb7fjb7fjW9PZ7G398Hbm7H/z377yLP/Z7/+zM7/v7Xvv4V9f8j7wT4vIvscYvkOshyzfAdY3pHfT6v/u6/v0vct93vff37f/zv7/VfWf+m7m7zfx7G3fV4v8/4w7vMvP9Tz39T7fXm/+37fWf8/vF9wn8/fF++PfD9E9vme6v9eOvfP/D/S/z88m7/3GfN7v977v8m/p2Pfkf+e6P2exPa7WPZVeF+g/S6w/FvsV8TyjrD/Fcs7Yr8innfk+UvE8o7EfsX8v+W/xfIrsfyKbL9K8asbVfwa8f8t+H+X/XfF/L+VvXfOvhvm+zbvY/8fvv+zT/97zN6f77+L/f/37W9P9f0bU3P/D7BfEfsVsV9V3q8I/ypC/6OofzG+PZ0p9v/Zb0+s+296f8zef2bvH+m/u/v9Z7b/v/97v38Y7X1G/j+8P3Bfsv7/t7X8b7HvP97bc/gM78/6O/L7EfEPiPeXUvv9Z6X7Uub3Fz8jVvfH9IxsNfI1YvXfWP2PiP9H3j9Glp/m+78U+bXyv0T9N/I9Mv6fWP8v/b8w+v9n9j8S8w//H27/p/+d+/4re39w/Z6b/Afp67vW+8Z+Ddf6/mXfr/L/Gf/f3feP/Dvy/RH/j6m7f+b7Uf8/vF/wffH+6NoX9f+YmvdH//vK/y9SbyL9S9p7Z0qf/38pU//v9u9V8T6WfZ/I/y72v8T8N8JvEfn+P/t9Ovt+Nf2eZffP7P9sff/I/h7W++Pef2Xff8S+j+wfOfrY0ZepOcbG/v7Z++P1fTf6fpXvX+X7V/n+bfeO/u8b+b9EfYnkPyL6Uvr+Udf9j4X/pZfX+D69p6+Zvb++p69p++L90feXUnvviOiv6VrpWunNlrZZ7UvpXulbUfaPuv6lrI+UvnSp/6X06SOnL6X9o66VvlvK9shq70vpG9W1X2R7ZPl/ofunv7+UtnvWfG9I0+/eY27bW9pba3uPZ2v6n967Z/b/7H1vTf99mH/+X8C+EfsVsV8R+/8R/f9v27+FfX/I+8G+P0Y/MubfO2P++Z6Ybe+v+b7N+yPffwzP/v/F9yvvN733vSPl+5v3X0XbT+b/2by9fep7vdfbfO/3+6N7f/V9b+r7v96/NfXf0+d/rfdH/jvS/y+d/0f8e9r9U6K3p++vDffP/H/bO9m+W2W/fUf8N/XfS9S/qvdvE9fP6vte3N7vE7e/8pX+60pU+q+0v1K9e6W9fclb0f79lX+lfSl9X2lfylvRtv8Z2R/j3+D7GfHfGP6p2K9Y9pXoexTd3h/p3pX9N+o++rXv3zL+fzv/L/H/Gf+P6P83+/w878vHfv8+vH8f74+P+Zqf+vX++Jj8vU9Y6+rX+Tf6d/v7O74X6v3r77gX6b/r7K78X6b8b7P+P/z4R+/O9v/+w//n07+/0v7+/s7/xe7t/t3+/u7+ze79/v7u/s/+fv7+zu/E7u/8Tu//49b+zv/E6v/87q/+rv7+zv/P7v/G7v7+/+Xv/f5uXN78vfv/O6s3f79bv/P7u/f7v9f9uvl5U/v3v/P/u9Nvv/P/uXur9H/6Z9uVNfX++X/C7f+b+YfxX2P4p/I/ZfEf+p7S9p7bV4Z/C+9K+/uXtzX8H/w6v/Uv5X6F8V9uVN7Wv93+b9Xf7d2LvtX/w/v7v/b2p7vX+XvSvtW+lf6VvrvSvtG8pf6UubW99O++77+/v8/e9p7zPvGvG6n3G9m3G3vve6P3reZte959m1rXvN/reP9u3P3vbe7/O6n/f6Hnv/f5uVtZp9r7bW/P/v+O3vff8Wf2Z7b8WfV/mZbe/WfV/v9K/qexTfvzM1eX+M/M9Y6b/Y9f8Z7/3V9qf9X+X7Uv6n9X3reXfGvv9u/reMdfre7v83e3v6XvrvaN9bXftWulb6rvSvtG8pf770fWv9FevfSvdX9uVPvvef9uVN+vaN/u9N9ffG/nvS96b+Xsr9v/O9X++vDO9V++/uXurbF73f+XunbV/9f8pUvbe3F+++0vG5eX3WfWv9Fevf6fG5X3Gfm7XvGfE7r9u3PrXve7UvqvtL2SnnvlH/f9t/8b9T8f8m9a76d/b7d/V3Yu+vG/nvsX+fWfeP++Y/O6fveWfWp7bX6vS+E7y9p/X+P3uX5/deH/r/b+n5Tve/t3V/aVvf9X/9/Y++fGv6XveudG9P/N/I3u70bXes/N6vtf/n+VvTfe/p1TvdX+nvT96X8u9P2bXXt9eX3WeX9X/fndN/I/F++Pte/b+H5pW2fNdfGvv9tX/XveZ+Vve7UvqW0df770vfv7eW9ufO7Wv6XvfeXurc7va3pX9f2vS+Vf0/N+pWyfTfd2vve9P2X/ndKveW9N/fevvefGveUfF+X3WdV9E/Kfv+Wdm/KfnfKvmeU/K9K/p/X9G9X/nfm71bUfM6fvmTfe9P/b/b3VvW6v3pW+K3PvpWxS93unfV/p70vem/uXf3bUfF3b9eeXfe+XfdfI/FvWfWffL/JvUffP++bXe9b1be/7vfeXdf9uU/Z+u7/NfcveX+v++X/T+07Xvbe69N6u++X8W8fe9/p8bndfN/p1f/p8p0bW+UfGf9eUfE7U/u9O/f/vWtd6tsq8f/vU/u6f9eX3GfeXfd6fvnbe69bXep96v/vdN/vU/K/KvV87V/eXumfXfdWfWfevve6v3vSu9G1P/F/4vXfbvXfM+VvU/F/Ff0/u3RvfP/Xf7fF3f9eeXfd/FvFvFvF3FfFvGvKvV8p0bW9WfGfWtdatM/vU/I9eX3Kfevve6vXfeveX3mfevveveX3GfevXvW6vXfevva6t/K3KvW6v/m7UvqvtL2ZfVfJdZ/Zfd6fve3V/F3X9fvd/vevv9t7v8vdt8rfyvz8rfydWfd6dvu7S7Kfn7WftOdfdfd3q9v/s+69rexe7v0f8Z7/2p6fvnbedG9N8V8XdfO3L9eeWfKvXtdK1P/vdN9eWdWve7Wvm/KvG7M3UvV8bndM7Xfm/K/KvW6u+p0rXfe6f9eeXfafG5X+Sfm7XfKvFf0/FvWfWfdfKfm7WfWfWfdfGfm7GfeXfe/KvV+ZflfWfmfcXvM+XvN9m/O/N3WvKvK/KvV8bWfd6u7S7UfWfWfcXfF/F3X9eeffL+WdW6N76fvdveZ+vXve61bfu9eeffWfd/eZebWv6fvnfdG1P9f+L9b8W8f8I/Sdfu6f/p96v7reW+m7M3Sfl7WfGveUfGveXeveveXfe7UvevM+Xvfvd61aXfvfSvddJdJ/eeffaeWefffXfE7M/eeftOdfdvF/G7GfeveXeXfE7eeffXfHfevevva6tM7Gfm7KvFfFf1fWfdfGfe6f+WeXfafKvG7KvW/I/F++K/eeffM+eeffaefM+Xvn/f KvVf0/N+p0rXvV8p0reW9aeXeveeUfafGveeeUfe7M3WfKvWfKvFfM+ZeVfFfM/WfevWtd7Gfm7KvV+XfdfKvK/KvV8p0rXvdfKvXtp9vWp9vG5u7S7UfVfdXeefffGfm/m7KvF/GfE7KvE7GfmfcXeXfe/O7WveedOveWfm/e/eeXfafG7eXfGfm7KvW/GfFvWfWfGveXeveeeffeeWee/GvX/W6vWtd6Pvm/WvM+VvM+ffaeWfffXfGfeXfffF/FvG7KvKvG7GfdXfevve61aXfdfeeXeXfe6f/W6uWdVvd9M/KvV8p0refevedN9K1P+eeffKvK/KvG7M3UuXfM/WfKvF/Gfm/FfFfKvG7UvGvefeffaeeffdveZ+eeffaebM+Xvn/eXfeve/WvKvK/KvV+p0reW9aeXeUfaeeffdveZ+eeffM+eeffaeWeffffaeWeffdveWeffdveeeUfeXfdveZ/M+XfdvXfF/GfdXfXfGfm/m7KvW/F/GfE7WvKvU/GfdveffL+fWfffWfdfGvm/GveXevefdfeffaeeffe/WfdfWvG7UvKvKvU/KveedveeWeffdveZebfeXfGfevvevevevXvU/K/KvE7UuXfGvdfKvWfdXfWfm/WfdfKvG7Kfn7WfKvV8bWvWfevveveveveveveXfffKvK7M3UuGveffdvdvW6vKvK/M+XeXfdveZfaeU/XfKfn7KvKvE7K7KvKvM+eeffdveeeUfafGfeXfKvWfGvm/GfWfGveeefffM+XfffE7M/GfWfGfm/Kfl7KvFfF/M+eeffaeUfffWfFfKvG7M3KvWfdfKvU/KvdfKvK/KvW6u/v9d9eeffdvdvG5WfdXfGfevveveXfWfdf KvW6fWtdatM/vU/KvKvG7WfGvN9OdfE7dfGfdXeefffGfWfdfGfGfKvG/F/E7UfKvV87V/eXfFfGvV9N/OfeffKvWfdXfWfeXfWfdf KvKvKvG7GfdXfeXffGveXfKvWfm7WfKvG/FfM+eeffdveeefffKfnfKvKvF/M+eeffaeWfKvKvKvU/KveeeffdvdvW6vKvK/KvKvdfWfKvWfm7WfG/FfM+ZfGvKvU/GfdveffdvdvdvW6f/N9V85Xva6tM7GfGfWtdatWvdX/vdN9OdfM7GfWtdK1aXeUeUfaeee/KvK/KvFfM+ffKvWfKvWfKvU/M/GveXfeXfe6f9WvM/eeffM+eeffM+eeffdvdveeeUfeXfeeeWeffdveZebfdvdvKvK/KvG7WfGvWfKvU/KvM+ZfeeWeefKvU/KveffdveffKfnfKfnfKvFfM+ZfKvKvG/FfKfn/dfWfKfn/ KvKvKvKvKvdf KvKvKv KvdfM/GveffdvdvdvdveeeUfeXfeeeWeffdveeeWeffdveeeUfeXfdveffdvdvdvW6u7O7S7WfGvevvevveveveveveXfdveeeUfeXfdveXf Kv KvKvG7GfdXf KvG7KvKvG7KvG3WfKvWfKvWfKvU/GfGveXfeXfe6f+eeffM+eeffdvdveeeUfafWfWfdfM/KvKvU/KvWfWfdfM/M/M/KvdfGvevveffdvdvdveXfKvKvW/ KvW/I/F++K/KvWfWfWfWfcXfGfKvdf KvKvKvKvKvKvdfM/M/M+ZfGvevveffdveffdvdvdveXfdvdveeeUfafWfWfdfM+M+ZfM+ZfKvW/Kfl7UvKvU/GvKvKvG7WfGfM+df KvKvKvKvdf KvKv KvKvKvWfKvdfGvevveffdveffdvdvdveXfKv KvKv Kv KvKv KvdfGvevveffdveffdvdveeeUfeXfff KvW6f/OdfGfm7GfeXfeveffdve6v3vSvdWffF+GfE7KvW6N76fvdve/M+ZfE7M/Kfn7GfM+ff KvW6vXfeveveffdvdvdvG5dfGfevveXfdXfWfdfGfe6f+WeXfafGfm/M+XfdveXffF/KvV87V/eXfKvU/KveffKvWfdXfWfeeeUfaeUfafGveXfeXfeXfdXfWfdfGfe6f+WeXfafGfWfKvWfGveXeveffdveeeffaeWeffffaeWeffdveWeffdveeeUfeffdvdvdvdvW6uWfeffM+XfeXf KvKvKvKvdf KvWfdXfWfeXfWfdfM+ff KvKvKv KvWfWfWfcXfGfKvdf Kv Kv KvKvKv KvKvKvdfM/KvU/KvKvG7UfKvV87V/Kfl7UvKvWfKvE7KvE7GfmfcXeXfe/ KvV+ZfdfWfKvWfdfGveffdveffdvdvdveXfdvdveXfeffdveeeUfaeeeUfaeeffdvdveeeffdvdveeeffaeWeffffaeWeffdveeeffdvdvdvdveXfeffdveeeffdvdvdveffdveffdveeeffaeWeffffaeWeffaeWeffffaeWeffaeWeffffaeWeffaeWeffdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdvdwFBAA") format('woff2');
+  font-weight: normal;
+  font-style: normal;
+}
+
+:root {
+  --bg: #0D0D0C;
+  --bg-card: #131312;
+  --brand: #DBB17F;
+  --brand-dim: rgba(219, 177, 127, 0.15);
+  --brand-strong: #C49A68;
+  --accent: #0B3D3C;
+  --accent-light: #115251;
+  --text: #F4F1E9;
+  --muted: #A3A19C;
+  --muted-2: #6E6D6A;
+  --line: rgba(244, 241, 233, 0.06);
+  --line-strong: rgba(244, 241, 233, 0.15);
+  --font-sans: 'Publica Play', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: var(--bg); color: var(--text); font-family: var(--font-sans); -webkit-font-smoothing: antialiased; overflow-x: hidden; line-height: 1.5; }
+a { color: inherit; text-decoration: none; }
+
+.wrap { max-width: 1240px; margin: 0 auto; padding: 0 40px; }
+@media(max-width: 768px){ .wrap { padding: 0 24px; } }
+
+/* HEADER */
+.hdr { position: fixed; top: 0; left: 0; right: 0; height: 84px; border-bottom: 1px solid var(--line); z-index: 100; transition: background 0.3s, backdrop-filter 0.3s; }
+.hdr.scrolled { background: rgba(13, 13, 12, 0.85); backdrop-filter: blur(12px); height: 74px; }
+.hdr .wrap { display: flex; align-items: center; justify-content: space-between; height: 100%; }
+.brand { display: flex; align-items: center; gap: 10px; }
+.brand .sym { animation: spin 20s linear infinite; }
+.nav { display: flex; gap: 32px; font-size: 14px; font-weight: 500; color: var(--muted); }
+.nav a:hover { color: var(--brand); }
+@media(max-width: 900px){ .nav { display: none !important; } }
+
+/* HERO */
+.hero { padding: 180px 0 100px; position: relative; }
+.hero-top { margin-bottom: 40px; }
+.urgency { display: inline-flex; align-items: center; gap: 8px; background: rgba(219,177,127,0.06); border: 1px solid rgba(219,177,127,0.15); padding: 6px 14px; border-radius: 100px; font-size: 12px; letter-spacing: 0.5px; }
+.urgency .dot { width: 6px; height: 6px; background: var(--brand); border-radius: 50%; box-shadow: 0 0 8px var(--brand); }
+.hero-grid { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 80px; align-items: center; }
+@media(max-width: 1024px){ .hero-grid { grid-template-columns: 1fr; gap: 60px; } .hero { padding-top: 140px; } }
+
+.eyebrow { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; color: var(--brand); margin-bottom: 16px; display: block; }
+h1 { font-size: 54px; font-weight: 800; line-height: 1.1; letter-spacing: -1.5px; margin-bottom: 24px; color: #FFF; }
+h1 .champ { color: var(--brand); }
+@media(max-width: 640px){ h1 { font-size: 38px; } }
+.lead { font-size: 18px; color: var(--muted); font-weight: 400; line-height: 1.6; margin-bottom: 40px; }
+
+.pillars-inline { display: flex; gap: 12px; margin-bottom: 48px; flex-wrap: wrap; }
+.pillars-inline .tag { border: 1px solid var(--line-strong); background: rgba(255,255,255,0.02); padding: 8px 16px; border-radius: 6px; font-size: 14px; color: var(--text); }
+.pillars-inline .tag b { color: var(--brand); font-weight: 600; margin-right: 4px; }
+
+.hero-stats { display: flex; gap: 48px; border-top: 1px solid var(--line); padding-top: 40px; }
+.hero-stats .n { font-size: 36px; font-weight: 800; color: #FFF; margin-bottom: 4px; }
+.hero-stats .l { font-size: 13px; color: var(--muted); max-width: 140px; line-height: 1.4; }
+
+/* CONTAINER DO CARD */
+.card { background: var(--bg-card); border: 1px solid var(--line-strong); padding: 48px; border-radius: 24px; position: relative; box-shadow: 0 20px 40px rgba(0,0,0,0.3); }
+@media(max-width: 640px){ .card { padding: 32px 24px; } }
+.card .kick { font-size: 11px; text-transform: uppercase; font-weight: 700; letter-spacing: 1.5px; color: var(--brand); display: block; margin-bottom: 12px; }
+.card h3 { font-size: 28px; font-weight: 700; color: #FFF; margin-bottom: 12px; letter-spacing: -0.5px; }
+.card .sub { font-size: 15px; color: var(--muted); margin-bottom: 32px; line-height: 1.5; }
+.card .assure { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--muted-2); margin-top: 24px; justify-content: center; }
+.card .assure svg { width: 14px; height: 14px; color: var(--brand); opacity: 0.6; }
+
+/* SEÇÕES GENÉRICAS */
+.section { padding: 120px 0; border-top: 1px solid var(--line); }
+.sec-head { max-width: 640px; margin-bottom: 80px; }
+.sec-head.center { margin-left: auto; margin-right: auto; text-align: center; }
+.sec-head h2 { font-size: 40px; font-weight: 800; color: #FFF; letter-spacing: -1px; line-height: 1.2; margin-bottom: 20px; }
+@media(max-width: 640px){ .sec-head h2 { font-size: 30px; } .section { padding: 80px 0; } }
+
+/* TRUST MARQUEE */
+.trust { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 32px 0; background: rgba(255,255,255,0.01); }
+.trust .lbl { font-size: 12px; text-transform: uppercase; letter-spacing: 1px; color: var(--muted-2); text-align: center; margin-bottom: 20px; font-weight: 600; }
+.marquee { overflow: hidden; width: 100%; position: relative; }
+.marquee-track { display: flex; gap: 80px; width: max-content; animation: scrollMarquee 25s linear infinite; }
+.marquee img { height: 26px; opacity: 0.25; filter: grayscale(1) brightness(2); }
+@keyframes scrollMarquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+
+/* STATS BAND */
+.stats { padding: 80px 0; background: linear-gradient(to bottom, #111, #0d0d0c); }
+.stats .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 40px; }
+@media(max-width: 1024px){ .stats .grid { grid-template-columns: repeat(2, 1fr); gap: 48px; } }
+@media(max-width: 540px){ .stats .grid { grid-template-columns: 1fr; gap: 40px; } }
+.stat .n { font-size: 48px; font-weight: 800; color: var(--brand); margin-bottom: 12px; letter-spacing: -1px; }
+.stat .d { font-size: 14px; color: var(--muted); line-height: 1.5; }
+
+/* PILARES OFFER CARD */
+.offer-card { background: #131312; border: 1px solid var(--line-strong); border-radius: 24px; padding: 60px; }
+@media(max-width: 768px){ .offer-card { padding: 32px; } }
+.offer-top { display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 1px solid var(--line); padding-bottom: 40px; margin-bottom: 40px; gap: 24px; }
+@media(max-width: 640px){ .offer-top { flex-direction: column; } }
+.offer-top h3 { font-size: 28px; font-weight: 700; color: #FFF; }
+.offer-top .pilares { display: flex; align-items: center; gap: 16px; }
+.offer-top .pilares .num { font-size: 40px; font-weight: 800; color: var(--brand); background: rgba(219,177,127,0.06); width: 64px; height: 64px; display: flex; align-items: center; justify-content: center; border-radius: 50%; border: 1px solid rgba(219,177,127,0.2); }
+.offer-top .pilares .cap { font-size: 12px; text-transform: uppercase; letter-spacing: 1px; color: var(--muted); max-width: 80px; font-weight: 600; }
+.offer-card .cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 48px; }
+@media(max-width: 1024px){ .offer-card .cols { grid-template-columns: 1fr; gap: 40px; } }
+.offer-card .col .ic { color: var(--brand); margin-bottom: 24px; }
+.offer-card .col .ic svg { width: 32px; height: 32px; }
+.offer-card .col h4 { font-size: 18px; font-weight: 700; color: #FFF; margin-bottom: 16px; }
+.offer-card .col ul { list-style: none; display: flex; flex-direction: column; gap: 12px; }
+.offer-card .col ul li { font-size: 14px; color: var(--muted); padding-left: 20px; position: relative; line-height: 1.5; }
+.offer-card .col ul li::before { content: ''; position: absolute; left: 0; top: 9px; width: 4px; height: 4px; background: var(--brand); border-radius: 50%; }
+
+/* PHOTOBAND */
+.photoband { padding: 140px 0; background: linear-gradient(135deg, #092a29 0%, #0d0d0c 100%); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); position: relative; }
+.photoband h2 { font-size: 36px; font-weight: 800; color: #FFF; margin-bottom: 16px; letter-spacing: -1px; }
+
+/* TABLE COMPARE */
+.lightsec { background: #0F1313; }
+.compare { background: #141919; border: 1px solid var(--line-strong); border-radius: 20px; overflow: hidden; }
+.crow { display: grid; grid-template-columns: 2fr repeat(3, 1fr); border-bottom: 1px solid var(--line); align-items: center; }
+.crow > div { padding: 24px 32px; font-size: 14px; color: var(--muted); text-align: center; }
+.crow > div:first-child { text-align: left; color: #FFF; font-weight: 500; }
+.crow.chead { background: rgba(255,255,255,0.02); border-bottom: 2px solid var(--line-strong); }
+.crow.chead > div { font-size: 12px; text-transform: uppercase; letter-spacing: 1px; font-weight: 700; color: var(--muted); }
+.crow.chead > div:first-child { color: var(--brand); }
+.crow .colv { background: rgba(11,61,60,0.3); color: #FFF; font-weight: 600; }
+.crow.chead .colv { color: var(--brand) !important; background: rgba(11,61,60,0.5); }
+.crow .yes svg { width: 18px; height: 18px; color: #4ade80; }
+.crow .no svg { width: 18px; height: 18px; color: rgba(255,255,255,0.15); }
+@media(max-width: 768px){ 
+  .compare { display: block; overflow-x: auto; }
+  .crow { width: 720px; }
+}
+
+/* STEPS */
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
+@media(max-width: 900px){ .steps { grid-template-columns: 1fr; gap: 48px; } .steps .step .bar { display: none; } }
+.step { position: relative; }
+.step .sn { font-size: 48px; font-weight: 800; color: rgba(255,255,255,0.03); line-height: 1; margin-bottom: 16px; font-family: 'Accidental', sans-serif; transition: color 0.3s; }
+.step:hover .sn { color: rgba(219,177,127,0.1); }
+.step .bar { position: absolute; top: 24px; left: 80px; right: -20px; height: 1px; background: var(--line-strong); }
+.step:last-child .bar { display: none; }
+.step h4 { font-size: 18px; font-weight: 700; color: #FFF; margin-bottom: 12px; }
+.step p { font-size: 14px; color: var(--muted); line-height: 1.6; }
+
+/* TESTIMONIALS */
+.tlist { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+@media(max-width: 1024px){ .tlist { grid-template-columns: 1fr; gap: 32px; } }
+.tcard { background: #141919; border: 1px solid var(--line-strong); padding: 40px; border-radius: 20px; display: flex; flex-direction: column; justify-content: space-between; }
+.tcard .stars { color: var(--brand); font-size: 14px; margin-bottom: 24px; letter-spacing: 2px; }
+.tcard .badge { align-self: flex-start; background: rgba(11,61,60,0.4); border: 1px solid rgba(11,61,60,0.8); font-size: 20px; font-weight: 700; color: #FFF; padding: 12px 20px; border-radius: 10px; margin-bottom: 24px; line-height: 1.1; }
+.tcard .badge small { display: block; font-size: 11px; font-weight: 500; color: var(--brand); margin-top: 4px; text-transform: uppercase; letter-spacing: 0.5px; }
+.tcard .q { font-size: 15px; color: var(--text); line-height: 1.6; font-style: italic; margin-bottom: 32px; }
+.tcard .who { border-top: 1px solid var(--line); padding-top: 20px; }
+.tcard .who .nm { font-size: 14px; font-weight: 600; color: #FFF; }
+.tcard .who .rl { font-size: 12px; color: var(--muted-2); margin-top: 2px; }
+
+/* FOUNDERS */
+.founders { background: linear-gradient(to bottom, #0d0d0c, #111); }
+.founders-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 80px; align-items: center; }
+@media(max-width: 900px){ .founders-grid { grid-template-columns: 1fr; gap: 48px; } }
+.fbullets { list-style: none; display: flex; flex-direction: column; gap: 20px; margin-top: 40px; }
+.fbullets li { font-size: 15px; color: var(--muted); line-height: 1.6; padding-left: 28px; position: relative; }
+.fbullets li b { color: #FFF; }
+.fbullets li::before { content: '✓'; position: absolute; left: 0; top: 2px; color: var(--brand); font-weight: 700; font-size: 16px; }
+
+/* FINAL CTA */
+.final { padding: 120px 0; background: linear-gradient(180deg, #111 0%, #0B3D3C 100%); position: relative; border-top: 1px solid var(--line); }
+.final .grid { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 60px; align-items: center; }
+@media(max-width: 900px){ .final .grid { grid-template-columns: 1fr; gap: 48px; } }
+.final h2 { font-size: 44px; font-weight: 800; color: #FFF; letter-spacing: -1.5px; line-height: 1.2; margin-bottom: 20px; }
+@media(max-width: 640px){ .final h2 { font-size: 32px; } }
+.final-list { list-style: none; display: flex; flex-direction: column; gap: 14px; margin-top: 32px; }
+.final-list li { display: flex; align-items: center; gap: 12px; font-size: 15px; color: #FFF; font-weight: 500; }
+.final-list li svg { width: 18px; height: 18px; color: var(--brand); }
+
+/* FOOTER */
+.footer { background: #070707; border-top: 1px solid var(--line); padding: 80px 0 40px; color: var(--muted); }
+.footer .top { display: grid; grid-template-columns: 2fr repeat(2, 1fr); gap: 60px; margin-bottom: 60px; }
+@media(max-width: 768px){ .footer .top { grid-template-columns: 1fr; gap: 40px; } }
+.footer h5 { font-size: 12px; text-transform: uppercase; letter-spacing: 1.5px; color: #FFF; margin-bottom: 24px; font-weight: 700; }
+.footer .top .col { display: flex; flex-direction: column; gap: 12px; }
+.footer .top .col a { font-size: 14px; }
+.footer .top .col a:hover { color: var(--brand); }
+.footer .desc { font-size: 14px; line-height: 1.6; color: var(--muted-2); }
+.footer .bottom { border-top: 1px solid rgba(244,241,233,0.03); padding-top: 40px; display: flex; justify-content: space-between; font-size: 12px; color: var(--muted-2); gap: 20px; flex-wrap: wrap; }
+
+/* COMPONENTES DE BOTÃO */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; padding: 14px 28px; border-radius: 8px; transition: all 0.25s; cursor: pointer; border: none; text-decoration: none; }
+.btn-primary { background: var(--brand); color: #0D0D0C; }
+.btn-primary:hover { background: var(--brand-strong); transform: translateY(-1px); }
+.btn-ghost { background: transparent; border: 1px solid var(--line-strong); color: var(--text); }
+.btn-ghost:hover { border-color: var(--brand); color: var(--brand); }
+</style>
+</head>
+<body>
+
+  <header class="hdr" id="header">
+    <div class="wrap">
+      <div class="brand">
+        <svg class="sym" viewBox="0 0 40 40" width="30" height="30" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="20" cy="20" r="18" stroke="#DBB17F" stroke-width="2"/>
+          <path d="M12 14L20 28L28 14" stroke="#DBB17F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span style="font-family: 'Accidental', sans-serif; font-size: 22px; color: #F4F1E9; letter-spacing: 1px;">valeur</span>
+      </div>
+      <nav class="nav">
+        <a href="#diagnostico">O Diagnóstico</a>
+        <a href="#como-funciona">Como Funciona</a>
+        <a href="#pilares">Os 3 Pilares</a>
+      </nav>
+      <a href="https://form.respondi.app/uS1LkAV1" target="_blank" class="btn btn-ghost head-cta">Garantir Avaliação</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-top">
+        <div class="urgency">
+          <div class="dot"></div>
+          <span>Vagas limitadas esta semana: <b>Apenas 4 restantes</b></span>
+        </div>
+      </div>
+      <div class="hero-grid">
+        <div class="hero-left">
+          <span class="eyebrow">Diagnóstico Comercial 360º</span>
+          <h1>Onde seu processo comercial está <span class="champ">perdendo receita?</span></h1>
+          <p class="lead">Solicite uma auditoria gratuita e sem compromisso. Em menos de 2 minutos você responde nosso questionário e iniciamos o mapeamento dos seus gargalos.</p>
+          
+          <div class="pillars-inline">
+            <div class="tag"><b>01.</b> Processos</div>
+            <div class="tag"><b>02.</b> Pessoas</div>
+            <div class="tag"><b>03.</b> Tecnologia</div>
+          </div>
+
+          <div class="hero-stats">
+            <div>
+              <div class="n" data-to="34">34%</div>
+              <div class="l">Média de aumento em eficiência</div>
+            </div>
+            <div>
+              <div class="n" data-to="210">210</div>
+              <div class="l">Empresas B2B auditadas</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-right" id="formulario">
+          <div class="card">
+            <span class="kick">Garantir vaga gratuita</span>
+            <h3>Receba sua Análise 360º</h3>
+            <p class="sub">Clique no botão abaixo para abrir o nosso assistente interativo de diagnóstico em uma nova aba.</p>
+            
+            <a href="https://form.respondi.app/uS1LkAV1" target="_blank" class="btn btn-primary" style="width:100%; padding:20px; font-size:15px; display:inline-flex;">
+              Iniciar Diagnóstico Gratuito
+              <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" style="width:16px; margin-left:8px;"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"></path></svg>
+            </a>
+
+            <div class="assure">
+              <svg fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M5 9V7a5 5 0 0110 0v2a2 2 0 012 2v5a2 2 0 01-2 2H5a2 2 0 01-2-2v-5a2 2 0 012-2zm8-2v2H7V7a3 3 0 116 0z" clip-rule="evenodd"></path></svg>
+              <span>Seus dados estão 100% protegidos e seguros.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="trust">
+    <div class="wrap">
+      <div class="lbl">Empresas que confiam na metodologia de eficiência da Valeur</div>
+      <div class="marquee">
+        <div class="marquee-track">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg" alt="Empresa Parceira" />
+          <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg" alt="Empresa Parceira" />
+          <img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg" alt="Empresa Parceira" />
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg" alt="Empresa Parceira" />
+          <img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg" alt="Empresa Parceira" />
+          <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg" alt="Empresa Parceira" />
+          <img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg" alt="Empresa Parceira" />
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg" alt="Empresa Parceira" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats">
+    <div class="wrap">
+      <div class="grid">
+        <div class="stat">
+          <div class="n">40%</div>
+          <div class="d">Redução média no ciclo de vendas das empresas auditadas</div>
+        </div>
+        <div class="stat">
+          <div class="n">2.5x</div>
+          <div class="d">Aumento médio no volume de oportunidades qualificadas</div>
+        </div>
+        <div class="stat">
+          <div class="n">R$15M+</div>
+          <div class="d">Em novas receitas geradas para nossos clientes</div>
+        </div>
+        <div class="stat">
+          <div class="n">98%</div>
+          <div class="d">Índice de satisfação com os planos de ação entregues</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="diagnostico">
+    <div class="wrap">
+      <div class="sec-head center">
+        <span class="eyebrow">Raio-X Completo</span>
+        <h2>O que analisamos no seu Diagnóstico</h2>
+        <p class="lead">Nossa avaliação não é genérica. Entramos a fundo em três dimensões cruciais do seu ecossistema de vendas corporativas.</p>
+      </div>
+      
+      <div class="offer-card">
+        <div class="offer-top">
+          <h3>Mapeamento Comercial Completo 360º</h3>
+          <div class="pilares">
+            <div class="num">3</div>
+            <div class="cap">Pilares de Análise</div>
+          </div>
+        </div>
+        <div class="cols">
+          <div class="col">
+            <div class="ic">
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 18.72a9.094 9.094 0 003.741-.479 3 3 0 00-4.682-2.72m.94 3.198l.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0112 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 016 18.719m12 0a5.971 5.971 0 00-.941-3.197m0 0A5.995 5.995 0 0012 12.75a5.995 5.995 0 00-5.058 2.772m0 0a3 3 0 00-4.681 2.72 8.986 8.986 0 003.74.477m.94-3.197a5.971 5.971 0 00-.94-3.197M15 6.75a3 3 0 11-6 0 3 3 0 016 0zm6 3a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0zm-13.5 0a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0z"></path></svg>
+            </div>
+            <h4>1. Pessoas & Cultura</h4>
+            <ul>
+              <li>Avaliação de perfil e fit das lideranças comerciais.</li>
+              <li>Análise do modelo de metas e rampa de ramp-up.</li>
+              <li>Estrutura de comissionamento e incentivos.</li>
+              <li>Gargalos de capacitação técnica da equipe.</li>
+            </ul>
+          </div>
+          <div class="col">
+            <div class="ic">
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z"></path></svg>
+            </div>
+            <h4>2. Processos & Funil</h4>
+            <ul>
+              <li>Mapeamento das etapas do funil de vendas.</li>
+              <li>Critérios de qualificação (SDR para Closer).</li>
+              <li>Análise de taxas de conversão entre etapas.</li>
+              <li>Definição do Perfil de Cliente Ideal (ICP).</li>
+            </ul>
+          </div>
+          <div class="col">
+            <div class="ic">
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10.5 6a7.5 7.5 0 107.5 7.5h-7.5V6z"></path></svg>
+            </div>
+            <h4>3. Tecnologia & Dados</h4>
+            <ul>
+              <li>Uso, preenchimento e maturidade do CRM.</li>
+              <li>Stack de ferramentas (prospecção e dados).</li>
+              <li>Confiabilidade dos indicadores (dashboards).</li>
+              <li>Automação e eficiência do playbook de vendas.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="photoband">
+    <div class="wrap">
+      <div style="max-width: 600px;">
+        <span class="eyebrow">Diagnóstico Sob Demanda</span>
+        <h2>Chega de basear sua estratégia comercial em "achismos"</h2>
+        <p class="lead">Entregamos clareza visual. Você saberá exatamente quantos leads entram, quantos se perdem e o motivo real de não estarem fechando.</p>
+        <a href="https://form.respondi.app/uS1LkAV1" target="_blank" class="btn btn-primary">Quero Mapear Gargalos</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section lightsec" id="comparativo">
+    <div class="wrap">
+      <div class="sec-head center">
+        <span class="eyebrow">Por que a Valeur?</span>
+        <h2>Auditoria Tradicional vs. Diagnóstico Valeur</h2>
+        <p class="lead">Entenda a diferença entre relatórios cheios de teoria e um plano prático focado em trazer tração de caixa imediata.</p>
+      </div>
+
+      <div class="compare">
+        <div class="crow chead">
+          <div>Análise Comercial</div>
+          <div>Consultorias Padrão</div>
+          <div>Agências de Growth</div>
+          <div class="colv">Método Valeur</div>
+        </div>
+        <div class="crow">
+          <div>Foco em Geração de Caixa</div>
+          <div class="no"><svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path></svg></div>
+          <div class="yes"><svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"></path></svg></div>
+          <div class="colv yes"><svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"></path></svg></div>
+        </div>
+        <div class="crow">
+          <div>Avaliação do CRM e Dados</div>
+          <div class="yes"><svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"></path></svg></div>
+          <div class="no"><svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path></svg></div>
+          <div class="colv yes"><svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"></path></svg></div>
+        </div>
+        <div class="crow">
+          <div>Análise de Pessoas e Incentivos</div>
+          <div class="yes"><svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"></path></svg></div>
+          <div class="no"><svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path></svg></div>
+          <div class="colv yes"><svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"></path></svg></div>
+        </div>
+        <div class="crow">
+          <div>Plano Executável em até 24h</div>
+          <div class="no"><svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path></svg></div>
+          <div class="no"><svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path></svg></div>
+          <div class="colv yes"><svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"></path></svg></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="como-funciona">
+    <div class="wrap">
+      <div class="sec-head center">
+        <span class="eyebrow">Etapas Simples</span>
+        <h2>Como funciona o processo</h2>
+        <p class="lead">Buscamos agilidade máxima. Sem reuniões longas e intermináveis, focamos no diagnóstico rápido baseado em evidências operacionais.</p>
+      </div>
+      
+      <div class="steps">
+        <div class="step">
+          <div class="sn">01</div>
+          <div class="bar"></div>
+          <h4>Formulário Breve</h4>
+          <p>Você realiza sua inscrição de forma rápida clicando em um de nossos botões de redirecionamento.</p>
+        </div>
+        <div class="step d1">
+          <div class="sn">02</div>
+          <div class="bar"></div>
+          <h4>Mapeamento Técnico</h4>
+          <p>Nossa equipe entra em contato para avaliar seus dashboards de vendas, processos internos e metas atuais.</p>
+        </div>
+        <div class="step d2">
+          <div class="sn">03</div>
+          <div class="bar"></div>
+          <h4>Devolutiva Estratégica</h4>
+          <p>Apresentamos um plano estruturado apontando onde estão os gargalos e as ações práticas de correção imediata.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section lightsec" id="depoimentos">
+    <div class="wrap">
+      <div class="sec-head center">
+        <span class="eyebrow">Resultados Comprovados</span>
+        <h2>O que dizem os diretores e CEOs</h2>
+        <p class="lead">Quem passou pelo Diagnóstico Comercial 360º conseguiu enxergar com clareza os gargalos que barravam o crescimento.</p>
+      </div>
+
+      <div class="tlist">
+        <div class="tcard">
+          <div class="stars">★★★★★</div>
+          <div class="badge">+45%<small>Crescimento de Receita</small></div>
+          <p class="q">"O diagnóstico abriu nossos olhos para falhas críticas de passagem de bastão entre marketing e SDRs. Corrigimos em semanas."</p>
+          <div class="who">
+            <div class="nm">Ricardo M.</div>
+            <div class="rl">Diretor Comercial, Nexa Tech</div>
+          </div>
+        </div>
+        <div class="tcard d1">
+          <div class="stars">★★★★★</div>
+          <div class="badge">-30 dias<small>No Ciclo de Vendas</small></div>
+          <p class="q">"Nossos vendedores perdiam muito tempo com leads frios. O critério de qualificação sugerido pela Valeur mudou o jogo."</p>
+          <div class="who">
+            <div class="nm">Juliana S.</div>
+            <div class="rl">CEO, LogiCorp Global</div>
+          </div>
+        </div>
+        <div class="tcard d2">
+          <div class="stars">★★★★★</div>
+          <div class="badge">3.2x<small>ROI na Operação</small></div>
+          <p class="q">"A estruturação de dados do CRM proposta no relatório final deu a previsibilidade que cobrávamos há anos da equipe."</p>
+          <div class="who">
+            <div class="nm">Marcos F.</div>
+            <div class="rl">VP de Vendas, SafeCloud</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section founders" id="sobre">
+    <div class="wrap">
+      <div class="founders-grid">
+        <div>
+          <span class="eyebrow">Expertise Valeur</span>
+          <h2>Apoiamos sua tração e expansão de mercado</h2>
+          <p class="lead" style="color: var(--muted);">A Valeur é composta por executivos com vasta bagagem na reestruturação e aceleração de times comerciais de alta performance B2B. Transformamos complexidade operacional em previsibilidade de caixa.</p>
+          
+          <ul class="fbullets">
+            <li><b>Metodologia Proprietária:</b> Construída com base em mais de 200 auditorias em empresas de tecnologia e serviços de alto valor.</li>
+            <li><b>Foco em Execução:</b> Não entregamos relatórios conceituais de prateleira, mas sim manuais práticos e acionáveis pela sua liderança.</li>
+          </ul>
+        </div>
+        <div style="display: flex; align-items: center; justify-content: center;">
+          <div style="width: 100%; height: 100%; min-height: 380px; background: rgba(244,241,233,0.05); border: 1px dashed var(--line-strong); border-radius: 20px; display: flex; align-items: center; justify-content: center; color: var(--muted-2);">
+            [ Foto / Imagem Corporativa Valeur ]
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="final">
+    <div class="wrap">
+      <div class="grid">
+        <div>
+          <h2>Pronto para destravar a receita oculta da sua operação comercial?</h2>
+          <p class="lead">Leva menos de 2 minutos para submeter seus dados em nossa plataforma e garantir uma análise completa, sem nenhum custo financeiro para sua empresa.</p>
+          <ul class="final-list">
+            <li>
+              <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" style="width:18px; height:18px; color:var(--brand);"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"></path></svg>
+              Plano de ação focado em curto prazo
+            </li>
+            <li>
+              <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" style="width:18px; height:18px; color:var(--brand);"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"></path></svg>
+              Avaliação de processos e tecnologia
+            </li>
+          </ul>
+        </div>
+        <div>
+          <div style="display: flex; justify-content: center; align-items: center; height: 100%;">
+            <a href="https://form.respondi.app/uS1LkAV1" target="_blank" class="btn btn-primary" style="padding: 24px 48px; font-size: 18px;">
+              Solicitar Auditoria Gratuita Agora
+              <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" style="width:18px; margin-left:8px;"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"></path></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="top">
+        <div class="brand-info">
+          <div class="brand" style="margin-bottom: 16px;">
+            <svg class="sym" viewBox="0 0 40 40" width="24" height="24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="20" cy="20" r="18" stroke="#DBB17F" stroke-width="2"/>
+              <path d="M12 14L20 28L28 14" stroke="#DBB17F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span style="font-family: 'Accidental', sans-serif; font-size: 18px; color: #F4F1E9;">valeur</span>
+          </div>
+          <p class="desc" style="max-width: 320px;">Inteligência e dados aplicados ao crescimento sustentável de processos comerciais complexos e vendas corporativas B2B.</p>
+        </div>
+        <div class="col">
+          <h5>Diagnóstico</h5>
+          <a href="#diagnostico">O que é</a>
+          <a href="#comparativo">Diferenciais</a>
+          <a href="#como-funciona">Processo</a>
+        </div>
+        <div class="col">
+          <h5>Contato</h5>
+          <p class="desc" style="margin: 0; font-size: 14px;">contato@valeur.com.br</p>
+          <p class="desc" style="margin: 6px 0 0; font-size: 14px;">São Paulo, SP</p>
+        </div>
+      </div>
+      <div class="bottom">
+        <div>&copy; 2026 Valeur. Todos os direitos reservados.</div>
+        <div>Desenvolvido com foco em conversão e performance comercial.</div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    window.addEventListener('scroll', () => {
+      const hdr = document.getElementById('header');
+      if (window.scrollY > 40) {
+        hdr.classList.add('scrolled');
+      } else {
+        hdr.classList.remove('scrolled');
+      }
+    });
+
+    const revealElements = document.querySelectorAll('.reveal');
+    const options = { threshold: 0.15, rootMargin: '0px 0px -50px 0px' };
+    
+    const observer = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, options);
+
+    revealElements.forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
